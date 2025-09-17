@@ -1,0 +1,117 @@
+.infinity {
+    display: inline-block;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px rgb(75, 74, 74);
+    background-color: hsl(0, 0%, 98%);
+    margin-top: -20px;
+}
+body {
+    margin: 0;
+    text-align: center;
+    margin-top: 10%;
+    background: linear-gradient(to right, rgb(207, 206, 206) , rgb(241, 241, 241));
+    font-family: 'Itim', cursive;
+}
+[id^="q"],[id^="i"],[id^="w"],[id^="e"],[id^="r"],[id^="t"],[id^="y"]{
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    border: 1px black solid;
+}
+@keyframes changecolor {
+    0%{
+        background-color: white;
+    }
+    50%{
+        background-color: pink;
+    }
+    100%{
+        background-color: red;
+    }
+}
+#i2 {animation: changecolor 0.5s linear forwards 0.25s ;}
+#w2 {animation: changecolor 0.5s linear forwards 0.5s ;}
+#e2 {animation: changecolor 0.5s linear forwards 0.75s ;}
+#r2 {animation: changecolor 0.5s linear forwards 1s ;}
+#t2 {animation: changecolor 0.5s linear forwards 1.25s ;}
+#e3 {animation: changecolor 0.5s linear forwards 1.75s ;}
+#e4 {animation: changecolor 0.5s linear forwards 2s ;}
+#i5 {animation: changecolor 0.5s linear forwards 2.25s ;}
+#w5 {animation: changecolor 0.5s linear forwards 2.5s ;}
+#e5 {animation: changecolor 0.5s linear forwards 2.75s ;}
+#r5 {animation: changecolor 0.5s linear forwards 3s ;}
+#t5 {animation: changecolor 0.5s linear forwards 3.25s ;}
+#i7 {animation: changecolor 0.5s linear forwards 3.5s ;}
+#w7 {animation: changecolor 0.5s linear forwards 3.75s ;}
+#e7 {animation: changecolor 0.5s linear forwards 4s ;}
+#r7 {animation: changecolor 0.5s linear forwards 4.25s ;}
+#t7 {animation: changecolor 0.5s linear forwards 4.75s ;}
+#i8 , #t8 {
+    animation: changecolor 0.5s linear forwards 5s ;
+}
+#t9, #i9, #r9 , #w9 {
+    animation: changecolor 0.5s linear forwards 5.25s ;
+}
+#e8  {animation: changecolor 0.5s linear forwards 5.75s ;}
+#i11 {animation: changecolor 0.5s linear forwards 6s ;}
+#w11 {animation: changecolor 0.5s linear forwards 6.25s ;}
+#e11 {animation: changecolor 0.5s linear forwards 6.5s ;}
+#r11 {animation: changecolor 0.5s linear forwards 6.75s ;}
+#t11 {animation: changecolor 0.5s linear forwards 7s ;}
+#t12 , #i12 {
+    animation: changecolor 0.5s linear forwards 7.25s ;
+}
+#r13, #e13 , #w13 {
+    animation: changecolor 0.5s linear forwards 7.5s ;
+}
+#button , #button1 {
+    border-radius: 100px;
+    padding: 15px;
+    margin: 50px auto 0 auto;
+    position: relative;
+    background: rgb(233, 233, 236);
+    box-shadow: 2px 2px 2px ;
+}
+.hidden {
+    display: none;
+}
+@keyframes slide {
+    from {opacity: 0;transform: translate(60px);}
+    to   {opacity: 1; transform: translate(-50% , -50%);}
+}
+.loma {
+    margin: 50px auto 0 auto;
+    position: absolute;
+    width: 150px;
+    margin-top: -90px;
+    display: none;
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px rgb(165, 164, 164);
+}
+#Text {
+    margin-top: 40px;
+    display: none;
+    font-size: 20px;
+}
+@media (max-width: 767px) {
+    [id^="q"],[id^="i"],[id^="w"],[id^="e"],[id^="r"],[id^="t"],[id^="y"]{
+    width: 13px;
+    height: 13px;
+    display: inline-block;
+    border: 1px black solid;
+ }
+   .loma {
+    margin: 50px auto 0 auto;
+    position: absolute;
+    width: 100px;
+    margin-top: -70px;
+    display: none;
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px rgb(165, 164, 164);
+ } 
+   #Text {
+    margin-top: 30px;
+    display: none;
+ }
+}
